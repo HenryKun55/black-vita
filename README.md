@@ -25,14 +25,14 @@ Made with love by **HenryKun55**, based on [XBE Recomp](https://github.com/TGP48
 
 ## Plugins
 
-The game sets the Vita to its maximum normal speed (444 MHz) by itself. No overclock is needed to run it.
+The game runs at the Vita's maximum normal speed (444 MHz) by itself. **For the smoothest game, overclock to 500 MHz.**
 
 | Plugin | | What it does |
 |---|---|---|
 | **[CapUnlocker](https://github.com/GrapheneCt/CapUnlocker/releases/tag/v1.4)** | Recommended | Lets the game use the Vita's 4th core |
-| **[lolita500](https://github.com/AuroraWright/lolita500)** | Optional | Overclocks the Vita to 500 MHz. **Experimental, at your own risk** |
+| **[PSVshellPlus](https://github.com/GrapheneCt/PSVshellPlus)** | Recommended | Lets you set the CPU to 500 MHz while you play. **Overclocking is at your own risk** |
 
-The game was tested on a Vita with both. At 444 MHz it has not been measured yet, and heavy scenes may be slower.
+Most of our tests ran at 500 MHz. At 444 MHz the game is playable, but heavy scenes lag a little.
 
 To install CapUnlocker, copy `CapUnlocker.skprx` to `ur0:tai/`, add this line under `*KERNEL` in `ur0:tai/config.txt` and
 restart the Vita:
