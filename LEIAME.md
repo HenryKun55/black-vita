@@ -7,7 +7,7 @@
 Feito com amor por **HenryKun55**, com base no [XBE Recomp](https://github.com/TGP482/XboxXBE-Recomp) de **TGP482**.
 
 > [!IMPORTANT]
-> **Nenhum arquivo do jogo vem junto.** Você precisa da sua própria cópia de BLACK do Xbox original (versão americana).
+> **Nenhum arquivo do jogo vem junto.** Você precisa da sua própria cópia de BLACK do Xbox original (americana ou europeia).
 
 > [!WARNING]
 > Esta é uma **versão de teste**. As melhorias de velocidade ainda vêm desligadas, e só parte do jogo foi jogada em um
@@ -21,8 +21,26 @@ Feito com amor por **HenryKun55**, com base no [XBE Recomp](https://github.com/T
 | ⚙️ **Ajuste** | *Enable Unsafe Homebrew* ligado (Configurações > HENkaku Settings) |
 | 📦 **Instalador** | VitaShell |
 | 🧩 **Arquivo de gráficos** | `libshacccg.suprx` em `ur0:data/` (o app ShaRKBR33D instala) |
-| 💿 **Jogo** | Sua cópia de BLACK, Xbox, americana |
+| 💿 **Jogo** | Sua cópia de BLACK do Xbox original, americana ou europeia |
 | 💾 **Espaço** | Uns 2 GB livres |
+
+## Plugins recomendados
+
+O jogo funciona sem eles, mas mais devagar. Ele foi feito e testado com os dois ligados.
+
+| Plugin | O que faz |
+|---|---|
+| **[CapUnlocker](https://github.com/GrapheneCt/CapUnlocker/releases/tag/v1.4)** | Deixa o jogo usar o 4º núcleo do Vita |
+| **[lolita500](https://github.com/AuroraWright/lolita500)** | Roda o Vita na velocidade máxima (500 MHz) |
+
+Para instalar, copie os arquivos `.skprx` para `ur0:tai/` e adicione estas linhas abaixo de `*KERNEL` no
+`ur0:tai/config.txt`. Depois reinicie o Vita.
+
+```
+*KERNEL
+ur0:tai/CapUnlocker.skprx
+ur0:tai/lolita500.skprx
+```
 
 ## Como instalar
 
@@ -32,8 +50,9 @@ Feito com amor por **HenryKun55**, com base no [XBE Recomp](https://github.com/T
    - `default.xbe`
    - `GlobData.bin`
    - as pastas `chars`, `data`, `export`, `language`, `levels`, `sound` e `videos`
-4. **Copie tudo** para `ux0:data/black/game/` no Vita.
-5. **Abra o BLACK** e jogue!
+4. **Só para o disco europeu:** converta o seu `default.xbe`. [Veja como](#disco-europeu).
+5. **Copie tudo** para `ux0:data/black/game/` no Vita.
+6. **Abra o BLACK** e jogue!
 
 A pasta deve ficar assim:
 
@@ -52,6 +71,17 @@ ux0:data/black/game/
 
 Nos primeiros minutos o jogo dá umas travadas, porque o Vita está preparando os gráficos. Isso fica salvo para a
 próxima vez.
+
+### Disco europeu
+
+O jogo precisa do `default.xbe` americano. Dá para converter o seu em um PC com Python. Os outros arquivos ficam como
+estão.
+
+1. Baixe o [`apply_europe_patch.py`](apply_europe_patch.py) e o
+   [`europe.patch`](https://raw.githubusercontent.com/TGP482/BLACK-XBERecomp/main/src/common/europe.patch) (do TGP482).
+2. Coloque os dois em uma pasta com o seu `default.xbe`, renomeado para `europe.xbe`.
+3. Rode: `python3 apply_europe_patch.py europe.patch europe.xbe default.xbe`
+4. Use o `default.xbe` novo. O disco europeu também traz os cinco idiomas.
 
 ## Controles
 
