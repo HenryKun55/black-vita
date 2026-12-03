@@ -33,6 +33,10 @@ O jogo funciona sem eles, mas mais devagar. Ele foi feito e testado com os dois 
 | **[CapUnlocker](https://github.com/GrapheneCt/CapUnlocker/releases/tag/v1.4)** | Deixa o jogo usar o 4º núcleo do Vita |
 | **[lolita500](https://github.com/AuroraWright/lolita500)** | Roda o Vita na velocidade máxima (500 MHz) |
 
+> [!CAUTION]
+> **O lolita500 força o Vita acima da velocidade normal (overclock).** Os autores avisam que é experimental. Use por sua
+> conta e risco.
+
 Para instalar, copie os arquivos `.skprx` para `ur0:tai/` e adicione estas linhas abaixo de `*KERNEL` no
 `ur0:tai/config.txt`. Depois reinicie o Vita.
 
