@@ -10,8 +10,7 @@ Made with love by **HenryKun55**, based on [XBE Recomp](https://github.com/TGP48
 > **No game files are included.** You need your own copy of BLACK for the original Xbox (USA or Europe).
 
 > [!WARNING]
-> This is an **early test version**. The speed improvements are still off by default, and only part of the game has been
-> played on a real Vita.
+> This is a **test version**. Only the first two levels have been played on a real Vita, so later ones may have problems.
 
 ## What you need
 
@@ -109,7 +108,11 @@ The game checks for a new version when it opens. **✕ installs it, ○ skips it
 
 ## Languages
 
-English, French, German, Italian and Spanish, the ones your copy of the game has. Brazilian Portuguese is in the works.
+**Brazilian Portuguese** is built in: menus, hints, objectives and messages. English, French, German, Italian and Spanish
+come from your copy of the game. The voices stay in English.
+
+The game follows your console's language. To choose another, go to **Options > Recomp Settings > General > Language** and
+restart the game.
 
 ## Credits
 
