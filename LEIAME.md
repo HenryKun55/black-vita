@@ -10,8 +10,8 @@ Feito com amor por **HenryKun55**, com base no [XBE Recomp](https://github.com/T
 > **Nenhum arquivo do jogo vem junto.** Você precisa da sua própria cópia de BLACK do Xbox original (americana ou europeia).
 
 > [!WARNING]
-> Esta é uma **versão de teste**. As melhorias de velocidade ainda vêm desligadas, e só parte do jogo foi jogada em um
-> Vita real.
+> Esta é uma **versão de teste**. Só as duas primeiras fases foram jogadas em um Vita real, então as outras podem ter
+> problemas.
 
 ## O que você precisa
 
@@ -111,7 +111,11 @@ O jogo procura uma versão nova ao abrir. **✕ instala, ○ pula.** Seus saves 
 
 ## Idiomas
 
-Inglês, francês, alemão, italiano e espanhol, os que a sua cópia do jogo tiver. O português do Brasil está a caminho.
+O **português do Brasil** já vem junto: menus, dicas, objetivos e mensagens. Inglês, francês, alemão, italiano e espanhol
+vêm da sua cópia do jogo. As vozes continuam em inglês.
+
+O jogo segue o idioma do seu Vita. Para escolher outro, vá em **Options > Recomp Settings > General > Language** e abra o
+jogo de novo.
 
 ## Créditos
 
