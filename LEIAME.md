@@ -24,26 +24,24 @@ Feito com amor por **HenryKun55**, com base no [XBE Recomp](https://github.com/T
 | 💿 **Jogo** | Sua cópia de BLACK do Xbox original, americana ou europeia |
 | 💾 **Espaço** | Uns 2 GB livres |
 
-## Plugins recomendados
+## Plugins
 
-O jogo funciona sem eles, mas mais devagar. Ele foi feito e testado com os dois ligados.
+O jogo coloca o Vita na velocidade máxima normal (444 MHz) sozinho. Não precisa de overclock para rodar.
 
-| Plugin | O que faz |
-|---|---|
-| **[CapUnlocker](https://github.com/GrapheneCt/CapUnlocker/releases/tag/v1.4)** | Deixa o jogo usar o 4º núcleo do Vita |
-| **[lolita500](https://github.com/AuroraWright/lolita500)** | Roda o Vita na velocidade máxima (500 MHz) |
+| Plugin | | O que faz |
+|---|---|---|
+| **[CapUnlocker](https://github.com/GrapheneCt/CapUnlocker/releases/tag/v1.4)** | Recomendado | Deixa o jogo usar o 4º núcleo do Vita |
+| **[lolita500](https://github.com/AuroraWright/lolita500)** | Opcional | Faz overclock do Vita para 500 MHz. **Experimental, por sua conta e risco** |
 
-> [!CAUTION]
-> **O lolita500 força o Vita acima da velocidade normal (overclock).** Os autores avisam que é experimental. Use por sua
-> conta e risco.
+O jogo foi testado em um Vita com os dois. Em 444 MHz ele ainda não foi medido, e as cenas pesadas podem ficar mais
+lentas.
 
-Para instalar, copie os arquivos `.skprx` para `ur0:tai/` e adicione estas linhas abaixo de `*KERNEL` no
-`ur0:tai/config.txt`. Depois reinicie o Vita.
+Para instalar o CapUnlocker, copie o `CapUnlocker.skprx` para `ur0:tai/`, adicione esta linha abaixo de `*KERNEL` no
+`ur0:tai/config.txt` e reinicie o Vita:
 
 ```
 *KERNEL
 ur0:tai/CapUnlocker.skprx
-ur0:tai/lolita500.skprx
 ```
 
 ## Como instalar
