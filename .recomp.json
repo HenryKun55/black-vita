@@ -1,0 +1,35 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Black",
+  "system": "Xbox",
+  "type": "recomp",
+  "project": "black-vita",
+  "status": "complete",
+  "targets": [
+    "PS Vita"
+  ],
+  "original": [
+    { "region": "USA" },
+    { "region": "Europe" }
+  ],
+  "toolchain": "XboxXBE-Recomp",
+  "approach": "Static recompilation of the Xbox game's x86 code (default.xbe, 2006) to C with TGP482's XboxXBE-Recomp, Direct3D 8 / DirectSound / the Xbox kernel reimplemented as host code, with a native GXM renderer on PS Vita",
+  "started": "2026-11-27",
+  "notes": "Playable start to finish on a real PS Vita through static recompilation; no emulator runs the game's CPU code. The game's Direct3D 8 draws go straight to a native GXM backend. Translated menus (pt-BR, FR, DE, IT, ES), an in-game updater and a European disc converter. Based on TGP482's black-xberecomp.",
+  "tags": [
+    "vita",
+    "xbox",
+    "direct3d8",
+    "gxm"
+  ],
+  "links": [
+    { "label": "Releases", "url": "https://github.com/HenryKun55/black-vita/releases" },
+    { "label": "black-xberecomp (TGP482)", "url": "https://github.com/tgp482/black-xberecomp" }
+  ],
+  "maintainers": [
+    {
+      "name": "HenryKun55",
+      "link": "https://github.com/HenryKun55"
+    }
+  ]
+}
